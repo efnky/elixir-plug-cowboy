@@ -1,4 +1,4 @@
-FROM hexpm/elixir:1.17.3-erlang-27.2.1-alpine-3.21.0 AS builder
+FROM hexpm/elixir:1.17.3-erlang-27.2-alpine-3.21.0 AS builder
 
 WORKDIR /app
 
